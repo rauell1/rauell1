@@ -98,14 +98,14 @@ Tools and apps I build in the open, shipped as versioned GitHub Releases. Most r
 | 📥 | **[ClipVault](https://github.com/rauell1/clipvault)** | Fully on-device Android video and audio downloader for X, Instagram, TikTok, LinkedIn and YouTube. No backend, no account, no tracking. | Kotlin, Compose | GPL-3.0 |
 | 🧹 | **[DriveSweep](https://github.com/rauell1/drive-sweep)** | Free Windows disk cleaner. Find what fills your drive, review it in clear charts, and clean safely to the Recycle Bin. | Python | MIT |
 | 🗂️ | **[GitHub Housekeeping](https://github.com/rauell1/github-housekeeping)** | Zero-dependency follow and repository housekeeping: audit non-followers, protect an allowlist, batch unfollow with undo, and clean up unused repos. Runs in the browser or the CLI. | JavaScript | MIT |
+| 🛡️ | **[TripWire OS](https://github.com/rauell1/tripwire-os)** | Local-first laptop intrusion detection and physical boot hardening: logon event correlation, BitLocker and boot checks, external vault storage and SHA-256 verified updates. | Python, PowerShell | MIT |
+| 📖 | **[ScripturePath](https://github.com/rauell1/Bible)** | Offline-capable Android Bible with all 66 books and easy-to-read character stories from Genesis to Revelation, plus daily reading goals and milestones. | Kotlin, Compose, Room | MIT |
 | ⚖️ | **[BeiSawa](https://github.com/rauell1/bei_sawa)** | The open source engine behind BeiSawa: an auditable value-for-money review agent for procurement records. | FastAPI, Next.js | MIT |
 
-**Public apps and games**
+**Games**
 
-| | App | What it does | Stack |
+| | Game | What it does | Stack |
 | :-: | :-- | :-- | :-- |
-| 🛡️ | **[TripWire OS](https://rauell1.github.io/tripwire-os/)** | Local-first laptop intrusion detection and physical boot hardening: logon event correlation, BitLocker and boot checks, external vault storage and SHA-256 verified updates. | Python, PowerShell |
-| 📖 | **[ScripturePath](https://github.com/rauell1/Bible/releases/latest)** | Offline-capable Android Bible with all 66 books and easy-to-read character stories from Genesis to Revelation, plus daily reading goals and milestones. | Kotlin, Compose, Room |
 | 🌍 | **[AFRICA.IO](https://africa-io.pages.dev)** | Offline, mobile-first real-time strategy game across all 54 African nations, with a procedural campaign, custom skirmishes against up to 7 rivals and daily missions. | TypeScript, Android |
 
 ---
