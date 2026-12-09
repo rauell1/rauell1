@@ -19,16 +19,21 @@
 
 ### 👋 Hi, I'm Roy
 
+<div align="justify">
+
 I'm an e-mobility and clean energy engineer in Nairobi, and the founder of **[Rauell Systems](https://rauell.systems)**.
 
 Africa is building its energy and mobility infrastructure right now, and most of the big calls are still made on gut feel: where a charger should go, how big a solar and battery system should be, whether a tender is fair value. I build the software that turns those calls into decisions you can defend.
 
-Rauell Systems runs on one rule: **calculate first, reason second, and leave the decision with a person.** Deterministic engineering and financial models do the maths, AI reads the documents and explains the results, and a human signs off. I also design, build and run the web platforms that organisations across Kenya rely on every day.
+Rauell Systems runs on one rule: **calculate first, reason second, and leave the decision with a person.** Deterministic engineering and financial models do the maths, AI reads the documents and explains the results, and a human signs off. I also design, build and run the web platforms that organisations across Kenya rely on every day, and I publish open source apps and tools for Android, Windows and the web.
+
+</div>
 
 <table>
   <tr>
     <td align="center"><h2>20</h2><sub>Live platforms I build<br/>and run</sub></td>
-    <td align="center"><h2>6</h2><sub>Products shipped under<br/>Rauell Systems</sub></td>
+    <td align="center"><h2>7</h2><sub>Products shipped under<br/>Rauell Systems</sub></td>
+    <td align="center"><h2>9</h2><sub>Open source and public<br/>apps and tools</sub></td>
     <td align="center"><h2>47</h2><sub>Kenyan counties reached<br/>by platforms I run</sub></td>
     <td align="center"><h2>3+ yrs</h2><sub>In clean energy<br/>and e-mobility</sub></td>
   </tr>
@@ -38,6 +43,7 @@ Rauell Systems runs on one rule: **calculate first, reason second, and leave the
 
 - 🧠 **Building Rauell Systems.** Decision intelligence for distributed energy, procurement and learning: StimaPulse, BeiSawa and the Rauell AI Academy, all live.
 - ⚡ **Making energy planning defensible.** StimaPulse takes a site from raw documents to a costed solar, battery and EV charging decision with NPV, IRR and LCOE, ready to present.
+- 🧰 **Building in the open.** Encrypted screen casting, an AI reply coach, an on-device downloader, a safe disk cleaner and more, all public on GitHub with versioned releases.
 - 🌍 **Shipping for organisations across Kenya.** Fast, secure platforms on Cloudflare Workers for youth movements, engineering firms, clean energy companies and professionals.
 - 🎓 **MBA candidate.** Adding commercial and financial depth to an engineering background.
 
@@ -55,6 +61,7 @@ Rauell Systems runs on one rule: **calculate first, reason second, and leave the
 | 🎯 | **[ScholarHub Africa](https://scholarhub-africa.rauell.workers.dev)** | Verified, fit-scored scholarships for African students, with an application tracker and weekly digest. |
 | 🔌 | **[ChajiGrid Kenya](https://chaji-grid.rauell.workers.dev)** | A marketplace connecting property owners with e-mobility companies to plan and host charging sites. |
 | 📝 | **[AI CV Builder](https://cv-builder.rauell.systems)** | Tailors a CV and cover letter to a job description, with PDF export. |
+| 💰 | **[FinTrack](https://finance.rauell.systems)** | Personal finance for East Africa: turns M-PESA and bank SMS into transactions, balances, budgets, bills and insights. |
 
 **Client platforms**
 
@@ -70,7 +77,36 @@ Rauell Systems runs on one rule: **calculate first, reason second, and leave the
 
 **Portfolios:** [Brian M. Burudi](https://brian-burudi.rauell.workers.dev) · [Stephen Ndichu](https://steve-ndichu.rauell.workers.dev) · [Doreen Muema](https://muemzyy.rauell.workers.dev) · [my own](https://royokola.me)
 
-> Every platform above runs on **Cloudflare Workers**, with Postgres on Neon or Supabase, uptime monitoring and documented security and contribution policies.
+> Every web platform above runs on **Cloudflare Workers**, with Postgres on Neon or Supabase, uptime monitoring and documented security and contribution policies.
+
+---
+
+### 🧰 Open source and apps
+
+<div align="justify">
+
+Tools and apps I build in the open, shipped as versioned GitHub Releases. Most run fully on-device, with no account and no tracking.
+
+</div>
+
+**Open source projects**
+
+| | Project | What it does | Stack | License |
+| :-: | :-- | :-- | :-- | :-: |
+| 📺 | **[LanCast](https://github.com/rauell1/LanCast)** | Encrypted local screen and audio casting from Windows to Android TV over Wi-Fi or USB. SPAKE2 pairing, AES-256-GCM, adaptive bitrate and H.265. No cloud, no account. | Electron, React, Kotlin | MIT |
+| 💬 | **[ConvoCraft](https://github.com/rauell1/convocraft)** | Android AI conversation coach for workplace, business, email and dating replies. Reads text, chat screenshots, photos and PDFs, and returns three replies with tone and risk notes. | Kotlin, Compose, NVIDIA NIM | MIT |
+| 📥 | **[ClipVault](https://github.com/rauell1/clipvault)** | Fully on-device Android video and audio downloader for X, Instagram, TikTok, LinkedIn and YouTube. No backend, no account, no tracking. | Kotlin, Compose | GPL-3.0 |
+| 🧹 | **[DriveSweep](https://github.com/rauell1/drive-sweep)** | Free Windows disk cleaner. Find what fills your drive, review it in clear charts, and clean safely to the Recycle Bin. | Python | MIT |
+| 🗂️ | **[GitHub Housekeeping](https://github.com/rauell1/github-housekeeping)** | Zero-dependency follow and repository housekeeping: audit non-followers, protect an allowlist, batch unfollow with undo, and clean up unused repos. Runs in the browser or the CLI. | JavaScript | MIT |
+| ⚖️ | **[BeiSawa](https://github.com/rauell1/bei_sawa)** | The open source engine behind BeiSawa: an auditable value-for-money review agent for procurement records. | FastAPI, Next.js | MIT |
+
+**Public apps and games**
+
+| | App | What it does | Stack |
+| :-: | :-- | :-- | :-- |
+| 🛡️ | **[TripWire OS](https://rauell1.github.io/tripwire-os/)** | Local-first laptop intrusion detection and physical boot hardening: logon event correlation, BitLocker and boot checks, external vault storage and SHA-256 verified updates. | Python, PowerShell |
+| 📖 | **[ScripturePath](https://github.com/rauell1/Bible/releases/latest)** | Offline-capable Android Bible with all 66 books and easy-to-read character stories from Genesis to Revelation, plus daily reading goals and milestones. | Kotlin, Compose, Room |
+| 🌍 | **[AFRICA.IO](https://africa-io.pages.dev)** | Offline, mobile-first real-time strategy game across all 54 African nations, with a procedural campaign, custom skirmishes against up to 7 rivals and daily missions. | TypeScript, Android |
 
 ---
 
@@ -89,12 +125,13 @@ Rauell Systems runs on one rule: **calculate first, reason second, and leave the
 ### 🛠️ Toolbox
 
 <p>
-  <img src="https://skillicons.dev/icons?i=ts,js,python,react,nextjs,tailwind,cloudflare,postgres,supabase,git,github,vscode&perline=12" alt="Languages and tools" />
+  <img src="https://skillicons.dev/icons?i=ts,js,python,kotlin,androidstudio,react,nextjs,electron,tailwind,cloudflare,postgres,supabase,git,github&perline=14" alt="Languages and tools" />
 </p>
 
 | Field | Tools |
 | :-- | :-- |
 | **Software** | TypeScript, Next.js, React, Python, Drizzle, Prisma, Neon, Supabase, Cloudflare Workers, LLM integration (NVIDIA NIM, OpenAI, Anthropic, Gemini) |
+| **Apps** | Kotlin, Jetpack Compose (Material 3), Room, WorkManager, Electron, GitHub Releases with in-app updates |
 | **Energy design** | PVsyst, PV*SOL, Homer Pro, AutoCAD, SketchUp |
 | **E-mobility** | Site qualification and scoring, OCPP, EVSE, load management, KPLC tariff applications |
 | **Standards and regulators** | IEC, IEEE, KEBS, EPRA, EMAK |
