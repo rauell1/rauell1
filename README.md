@@ -31,8 +31,8 @@ Rauell Systems runs on one rule: **calculate first, reason second, and leave the
 
 <table>
   <tr>
-    <td align="center"><h2>20</h2><sub>Live platforms I build<br/>and run</sub></td>
-    <td align="center"><h2>7</h2><sub>Products shipped under<br/>Rauell Systems</sub></td>
+    <td align="center"><h2>21</h2><sub>Live platforms I build<br/>and run</sub></td>
+    <td align="center"><h2>8</h2><sub>Products shipped under<br/>Rauell Systems</sub></td>
     <td align="center"><h2>9</h2><sub>Open source and public<br/>apps and tools</sub></td>
     <td align="center"><h2>47</h2><sub>Kenyan counties reached<br/>by platforms I run</sub></td>
     <td align="center"><h2>3+ yrs</h2><sub>In clean energy<br/>and e-mobility</sub></td>
@@ -43,6 +43,7 @@ Rauell Systems runs on one rule: **calculate first, reason second, and leave the
 
 - 🧠 **Building Rauell Systems.** Decision intelligence for distributed energy, procurement and learning: StimaPulse, BeiSawa and the Rauell AI Academy, all live.
 - ⚡ **Making energy planning defensible.** StimaPulse takes a site from raw documents to a costed solar, battery and EV charging decision with NPV, IRR and LCOE, ready to present.
+- 🗣️ **Making business tools you can speak to.** SautiBiz lets shop owners with disabilities run sales, stock, debts and customer messages by voice, in English or Kiswahili. Built for Hack for Inclusion 2027.
 - 🧰 **Building in the open.** Encrypted screen casting, an AI reply coach, an on-device downloader, a safe disk cleaner and more, all public on GitHub with versioned releases.
 - 🌍 **Shipping for organisations across Kenya.** Fast, secure platforms on Cloudflare Workers for youth movements, engineering firms, clean energy companies and professionals.
 - 🎓 **MBA candidate.** Adding commercial and financial depth to an engineering background.
@@ -62,6 +63,7 @@ Rauell Systems runs on one rule: **calculate first, reason second, and leave the
 | 🔌 | **[ChajiGrid Kenya](https://chaji-grid.rauell.workers.dev)** | A marketplace connecting property owners with e-mobility companies to plan and host charging sites. |
 | 📝 | **[AI CV Builder](https://cv-builder.rauell.systems)** | Tailors a CV and cover letter to a job description, with PDF export. |
 | 💰 | **[FinTrack](https://finance.rauell.systems)** | Personal finance for East Africa: turns M-PESA and bank SMS into transactions, balances, budgets, bills and insights. |
+| 🗣️ | **[SautiBiz](https://sautibiz.rauell.workers.dev)** | Voice-first shop assistant for entrepreneurs with disabilities: sales, stock, debts and customer messages in English or Kiswahili, read back before anything is saved. [Code](https://github.com/rauell1/sautibiz) |
 
 **Client platforms**
 
